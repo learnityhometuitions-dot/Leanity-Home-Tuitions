@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bright Future Tuitions</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+      color: #333;
+    }
+    header {
+      background: #2c3e50;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background: #34495e;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 30px;
+      max-width: 1000px;
+      margin: auto;
+      background: white;
+      margin-top: 20px;
+      border-radius: 8px;
+    }
+    h2 {
+      color: #2c3e50;
+    }
+    ul {
+      line-height: 1.8;
+    }
+    .contact {
+      background: #ecf0f1;
+      padding: 20px;
+      border-radius: 6px;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #2c3e50;
+      color: white;
+      margin-top: 30px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 20px;
+      background: #27ae60;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Bright Future Tuitions</h1>
+  <p>Quality Education for Classes 6 to 10</p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#courses">Courses</a>
+  <a href="#features">Why Us</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p>
+    Bright Future Tuitions provides expert coaching in Mathematics and Science
+    for school students. We focus on strong fundamentals, problem-solving skills,
+    and exam confidence.
+  </p>
+</section>
+
+<section id="courses">
+  <h2>Courses Offered</h2>
+  <ul>
+    <li>Class 6 – Mathematics, Science</li>
+    <li>Class 7 – Mathematics, Science</li>
+    <li>Class 8 – Mathematics, Science</li>
+    <li>Class 9 – Mathematics, Physics, Chemistry</li>
+    <li>Class 10 – Mathematics, Physics, Chemistry</li>
+  </ul>
+</section>
+
+<section id="features">
+  <h2>Why Choose Us?</h2>
+  <ul>
+    <li>Experienced and dedicated faculty</li>
+    <li>Small batch size</li>
+    <li>Regular tests and feedback</li>
+    <li>Concept-based learning</li>
+    <li>Affordable fees</li>
+  </ul>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <div class="contact">
+    <p><strong>Teacher:</strong> Pradeep</p>
+    <p><strong>Phone:</strong> 9XXXXXXXXX</p>
+    <p><strong>Email:</strong> brightfuturetuitions@gmail.com</p>
+    <p><strong>Location:</strong> Your City, India</p>
+    <a class="btn" href="mailto:brightfuturetuitions@gmail.com">Send Email</a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Bright Future Tuitions. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
